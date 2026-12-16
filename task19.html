@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+
+    <title>Task 19 - Salary Calculator</title>
+</head>
+
+<body>
+
+    <div class="container mt-5">
+
+        <h2>Salary Calculator</h2>
+        <p>Calculate Gross Salary, NHIF, NSSF, NHDF, Taxable Income and PAYE</p>
+
+        <form id="tax_form">
+
+            <div class="mb-3">
+                <label for="basic_salary" class="form-label">
+                    Basic Salary
+                </label>
+
+                <input type="number"
+                    class="form-control"
+                    id="basic_salary"
+                    required>
+            </div>
+
+            <div class="mb-3">
+                <label for="benefits" class="form-label">
+                    Benefits
+                </label>
+
+                <input type="number"
+                    class="form-control"
+                    id="benefits"
+                    required>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Calculate
+            </button>
+
+        </form>
+
+        <div class="mt-4">
+
+            <h4>Salary Breakdown</h4>
+
+            <table class="table table-bordered">
+
+                <thead>
+                    <tr>
+                        <th>Tax Category</th>
+                        <th>Tax Value (Ksh)</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Gross Salary</td>
+                        <td id="gross"></td>
+                    </tr>
+
+                    <tr>
+                        <td>NHIF</td>
+                        <td id="nhif"></td>
+                    </tr>
+
+                    <tr>
+                        <td>NSSF</td>
+                        <td id="nssf"></td>
+                    </tr>
+
+                    <tr>
+                        <td>NHDF</td>
+                        <td id="nhdf"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Taxable Income</td>
+                        <td id="taxable_income"></td>
+                    </tr>
+
+                    <tr>
+                        <td>PAYE</td>
+                        <td id="payee"></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="task19.js"></script>
+
+</body>
+</html>
